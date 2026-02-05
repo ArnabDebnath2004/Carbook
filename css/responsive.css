@@ -1,0 +1,90 @@
+@media(max-width :991px) {
+    .navbar-collapse{
+    text-align: center;
+    background-color: var(--color5);
+    border-radius: 1rem;
+    line-height: 0.5rem;
+}
+.nav-item a{
+    color: var(--color3);
+}
+.nav-item li{
+    margin: 1.5rem 0;
+}
+.footer-content h2{
+    font-size: 1rem;
+}
+}
+
+@media(max-width:370px){
+    .banner-text h1{
+        font-size: 1.6rem;
+    }
+    .navbar-brand img{
+        width: 8rem;
+    }
+    .partner-icon i{
+        font-size:1.5rem ;
+    }
+    .banner{
+           padding: 6rem 1rem 1rem;
+    }
+    .devices{
+           padding: 6rem 1rem 1rem;
+    }
+    
+}
+@media (max-width:767px){
+    .banner-text{
+        margin-top: 1rem;
+    }
+    .main-btn, .main-btn2{
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width:269px){
+    .banner{
+        padding: 4rem 1rem 1rem;
+    }
+    .devices{
+        padding: 4rem 1rem 1rem;
+    }
+    .car{
+        padding: 2rem 0rem 0rem;
+    }
+    .locations .map iframe{
+        height: 6rem;
+    }
+}
+
+
+@media (max-width:565px){
+    .partner-icon i{
+        font-size:1.7rem
+    }
+    .banner{
+           padding: 6rem 1rem 1rem;
+    }
+    .devices{
+           padding: 1rem 1rem 1rem;
+    }
+    .car{
+        padding: 0rem 0rem 3rem;
+    }
+
+    .locations .form{
+        padding: 0;
+    }
+
+    .locations .map iframe{
+        height: 15rem;
+    }
+}
+
+@media (max-width:1061px){
+    .nav-item a{
+        font-size: 1rem;
+    }
+}
+
